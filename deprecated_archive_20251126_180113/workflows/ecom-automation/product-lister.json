@@ -1,0 +1,10 @@
+{
+  "category": "Ecom Automation",
+  "workflow_name": "Product Lister",
+  "description": "Bulk create product listings from CSV + images (Shopify)",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/ecom/product_lister/lister_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

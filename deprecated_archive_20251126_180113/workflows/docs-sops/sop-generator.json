@@ -1,0 +1,10 @@
+{
+  "category": "Docs & SOPs",
+  "workflow_name": "SOP Generator",
+  "description": "Generates step-by-step SOPs from recorded workflows",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/docs/sop_generator_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

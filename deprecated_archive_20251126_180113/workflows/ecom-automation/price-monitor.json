@@ -1,0 +1,10 @@
+{
+  "category": "Ecom Automation",
+  "workflow_name": "Price Monitor",
+  "description": "Tracks competitor prices + suggests repricing rules",
+  "status": "Beta",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/ecom/price_monitor/monitor_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

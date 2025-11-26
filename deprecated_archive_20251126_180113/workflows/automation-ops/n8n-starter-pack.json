@@ -1,0 +1,10 @@
+{
+  "category": "Automation Ops",
+  "workflow_name": "n8n Starter Pack",
+  "description": "Prebuilt n8n flows for common integrations (Google, Slack, Gmail)",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/ops/n8n/starter_pack.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

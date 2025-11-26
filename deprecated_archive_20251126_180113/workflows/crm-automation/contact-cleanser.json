@@ -1,0 +1,10 @@
+{
+  "category": "CRM Automation",
+  "workflow_name": "Contact Cleanser",
+  "description": "Removes duplicates, normalizes names, validates emails",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/crm/cleaner/contact_cleanser_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

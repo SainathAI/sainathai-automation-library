@@ -1,0 +1,10 @@
+{
+  "category": "Social Media",
+  "workflow_name": "Auto Post Scheduler",
+  "description": "Creates 30-day content calendar + auto-posts to platforms",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/social/post_scheduler/scheduler_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

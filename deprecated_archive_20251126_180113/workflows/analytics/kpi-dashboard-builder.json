@@ -1,0 +1,10 @@
+{
+  "category": "Analytics",
+  "workflow_name": "KPI Dashboard Builder",
+  "description": "Auto-builds dashboard from Google Analytics + Sheets",
+  "status": "Planned",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/analytics/dashboard_builder_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

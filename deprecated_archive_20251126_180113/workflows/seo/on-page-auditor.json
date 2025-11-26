@@ -1,0 +1,10 @@
+{
+  "category": "SEO",
+  "workflow_name": "On-Page Auditor",
+  "description": "Crawls site + lists on-page fixes with priorities",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/seo/audit/onpage_audit_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

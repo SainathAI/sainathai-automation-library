@@ -1,0 +1,10 @@
+{
+  "category": "SEO",
+  "workflow_name": "Keyword Cluster Builder",
+  "description": "Extracts keyword clusters from seed keyword + SERP analysis",
+  "status": "Beta",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/seo/cluster_builder/cluster_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

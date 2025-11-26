@@ -1,0 +1,10 @@
+{
+  "category": "Email Automation",
+  "workflow_name": "Drip Nurture Flow",
+  "description": "Personalized drip sequences with behavior-based branching",
+  "status": "Planned",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/workflows/email/drip_nurture_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

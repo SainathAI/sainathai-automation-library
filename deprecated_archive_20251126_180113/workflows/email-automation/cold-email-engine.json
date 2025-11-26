@@ -1,0 +1,10 @@
+{
+  "category": "Email Automation",
+  "workflow_name": "Cold Email Engine",
+  "description": "AI-generated multi-step cold email sequences with spin variations",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/workflows/email/cold_engine_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

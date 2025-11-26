@@ -1,0 +1,10 @@
+{
+  "category": "Content Automation",
+  "workflow_name": "YouTube Script Generator",
+  "description": "AI-generated long-form video scripts based on niche + keywords",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/workflows/content/youtube_script_v2.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

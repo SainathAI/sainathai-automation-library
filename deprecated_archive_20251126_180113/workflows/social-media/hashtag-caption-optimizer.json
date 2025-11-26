@@ -1,0 +1,10 @@
+{
+  "category": "Social Media",
+  "workflow_name": "Hashtag & Caption Optimizer",
+  "description": "Generates captions + hashtag clusters per post for engagement",
+  "status": "Beta",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/social/copy/hashtag_caption_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

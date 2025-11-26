@@ -1,0 +1,10 @@
+{
+  "category": "Lead Generation",
+  "workflow_name": "LinkedIn Auto Outreach",
+  "description": "Scrapes target profiles + sends personalized connection messages",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/workflows/linkedin/outreach_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

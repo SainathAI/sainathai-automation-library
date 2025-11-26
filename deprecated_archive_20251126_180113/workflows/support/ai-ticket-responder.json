@@ -1,0 +1,10 @@
+{
+  "category": "Support",
+  "workflow_name": "AI Ticket Responder",
+  "description": "Auto-suggest ticket replies and triage severity",
+  "status": "Beta",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/support/ai_ticket_responder_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

@@ -1,0 +1,164 @@
+{
+  "workflows": [
+    {
+      "category": "Lead Generation",
+      "category_folder": "workflows/lead-generation",
+      "workflow_name": "LinkedIn Auto Outreach",
+      "manifest_file": "workflows/lead-generation/linkedin-auto-outreach.json",
+      "status": "Ready",
+      "description": "Scrapes target profiles + sends personalized connection messages"
+    },
+    {
+      "category": "Lead Generation",
+      "category_folder": "workflows/lead-generation",
+      "workflow_name": "Cold List Enricher",
+      "manifest_file": "workflows/lead-generation/cold-list-enricher.json",
+      "status": "Ready",
+      "description": "Enriches CSV leads with email, phone, company info using APIs"
+    },
+    {
+      "category": "Content Automation",
+      "category_folder": "workflows/content-automation",
+      "workflow_name": "YouTube Script Generator",
+      "manifest_file": "workflows/content-automation/youtube-script-generator.json",
+      "status": "Ready",
+      "description": "AI-generated long-form video scripts based on niche + keywords"
+    },
+    {
+      "category": "Content Automation",
+      "category_folder": "workflows/content-automation",
+      "workflow_name": "Blog Post Batch Writer",
+      "manifest_file": "workflows/content-automation/blog-post-batch-writer.json",
+      "status": "Beta",
+      "description": "Generates 10 SEO-optimized blog posts from keyword list"
+    },
+    {
+      "category": "SEO",
+      "category_folder": "workflows/seo",
+      "workflow_name": "Keyword Cluster Builder",
+      "manifest_file": "workflows/seo/keyword-cluster-builder.json",
+      "status": "Beta",
+      "description": "Extracts keyword clusters from seed keyword + SERP analysis"
+    },
+    {
+      "category": "SEO",
+      "category_folder": "workflows/seo",
+      "workflow_name": "On-Page Auditor",
+      "manifest_file": "workflows/seo/on-page-auditor.json",
+      "status": "Ready",
+      "description": "Crawls site + lists on-page fixes with priorities"
+    },
+    {
+      "category": "Email Automation",
+      "category_folder": "workflows/email-automation",
+      "workflow_name": "Cold Email Engine",
+      "manifest_file": "workflows/email-automation/cold-email-engine.json",
+      "status": "Ready",
+      "description": "AI-generated multi-step cold email sequences with spin variations"
+    },
+    {
+      "category": "Email Automation",
+      "category_folder": "workflows/email-automation",
+      "workflow_name": "Drip Nurture Flow",
+      "manifest_file": "workflows/email-automation/drip-nurture-flow.json",
+      "status": "Planned",
+      "description": "Personalized drip sequences with behavior-based branching"
+    },
+    {
+      "category": "CRM Automation",
+      "category_folder": "workflows/crm-automation",
+      "workflow_name": "Deal Pipeline Sync",
+      "manifest_file": "workflows/crm-automation/deal-pipeline-sync.json",
+      "status": "Planned",
+      "description": "Syncs leads from Google Sheets → CRM (HubSpot / Zoho)"
+    },
+    {
+      "category": "CRM Automation",
+      "category_folder": "workflows/crm-automation",
+      "workflow_name": "Contact Cleanser",
+      "manifest_file": "workflows/crm-automation/contact-cleanser.json",
+      "status": "Ready",
+      "description": "Removes duplicates, normalizes names, validates emails"
+    },
+    {
+      "category": "Social Media",
+      "category_folder": "workflows/social-media",
+      "workflow_name": "Auto Post Scheduler",
+      "manifest_file": "workflows/social-media/auto-post-scheduler.json",
+      "status": "Ready",
+      "description": "Creates 30-day content calendar + auto-posts to platforms"
+    },
+    {
+      "category": "Social Media",
+      "category_folder": "workflows/social-media",
+      "workflow_name": "Hashtag & Caption Optimizer",
+      "manifest_file": "workflows/social-media/hashtag-caption-optimizer.json",
+      "status": "Beta",
+      "description": "Generates captions + hashtag clusters per post for engagement"
+    },
+    {
+      "category": "Ecom Automation",
+      "category_folder": "workflows/ecom-automation",
+      "workflow_name": "Product Lister",
+      "manifest_file": "workflows/ecom-automation/product-lister.json",
+      "status": "Ready",
+      "description": "Bulk create product listings from CSV + images (Shopify)"
+    },
+    {
+      "category": "Ecom Automation",
+      "category_folder": "workflows/ecom-automation",
+      "workflow_name": "Price Monitor",
+      "manifest_file": "workflows/ecom-automation/price-monitor.json",
+      "status": "Beta",
+      "description": "Tracks competitor prices + suggests repricing rules"
+    },
+    {
+      "category": "Analytics",
+      "category_folder": "workflows/analytics",
+      "workflow_name": "KPI Dashboard Builder",
+      "manifest_file": "workflows/analytics/kpi-dashboard-builder.json",
+      "status": "Planned",
+      "description": "Auto-builds dashboard from Google Analytics + Sheets"
+    },
+    {
+      "category": "Docs & SOPs",
+      "category_folder": "workflows/docs-sops",
+      "workflow_name": "SOP Generator",
+      "manifest_file": "workflows/docs-sops/sop-generator.json",
+      "status": "Ready",
+      "description": "Generates step-by-step SOPs from recorded workflows"
+    },
+    {
+      "category": "Automation Ops",
+      "category_folder": "workflows/automation-ops",
+      "workflow_name": "n8n Starter Pack",
+      "manifest_file": "workflows/automation-ops/n8n-starter-pack.json",
+      "status": "Ready",
+      "description": "Prebuilt n8n flows for common integrations (Google, Slack, Gmail)"
+    },
+    {
+      "category": "Security",
+      "category_folder": "workflows/security",
+      "workflow_name": "Credential Vault Sync",
+      "manifest_file": "workflows/security/credential-vault-sync.json",
+      "status": "Planned",
+      "description": "Syncs encrypted credentials to vaults and rotates keys"
+    },
+    {
+      "category": "Support",
+      "category_folder": "workflows/support",
+      "workflow_name": "AI Ticket Responder",
+      "manifest_file": "workflows/support/ai-ticket-responder.json",
+      "status": "Beta",
+      "description": "Auto-suggest ticket replies and triage severity"
+    },
+    {
+      "category": "Testing",
+      "category_folder": "workflows/testing",
+      "workflow_name": "Regression Runner",
+      "manifest_file": "workflows/testing/regression-runner.json",
+      "status": "Planned",
+      "description": "Automated test runs for webhooks and API endpoints"
+    }
+  ]
+}

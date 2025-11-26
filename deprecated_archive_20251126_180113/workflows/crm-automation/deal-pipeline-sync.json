@@ -1,0 +1,10 @@
+{
+  "category": "CRM Automation",
+  "workflow_name": "Deal Pipeline Sync",
+  "description": "Syncs leads from Google Sheets → CRM (HubSpot / Zoho)",
+  "status": "Planned",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/crm/sync/pipeline_sync.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

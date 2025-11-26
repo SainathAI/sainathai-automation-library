@@ -1,0 +1,10 @@
+{
+  "category": "Testing",
+  "workflow_name": "Regression Runner",
+  "description": "Automated test runs for webhooks and API endpoints",
+  "status": "Planned",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/testing/regression_runner_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

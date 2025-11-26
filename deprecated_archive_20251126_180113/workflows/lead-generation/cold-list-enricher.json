@@ -1,0 +1,10 @@
+{
+  "category": "Lead Generation",
+  "workflow_name": "Cold List Enricher",
+  "description": "Enriches CSV leads with email, phone, company info using APIs",
+  "status": "Ready",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/data/enrich/enricher_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}

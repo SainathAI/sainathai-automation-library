@@ -1,0 +1,10 @@
+{
+  "category": "Content Automation",
+  "workflow_name": "Blog Post Batch Writer",
+  "description": "Generates 10 SEO-optimized blog posts from keyword list",
+  "status": "Beta",
+  "source_repo": "SainathAI Repo",
+  "original_file_path": "/workflows/content/blog_batch_v1.json",
+  "manifest_version": "v1",
+  "generated_by": "SainathAI Assistant"
+}
